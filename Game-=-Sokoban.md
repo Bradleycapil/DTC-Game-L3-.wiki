@@ -1,4 +1,4 @@
-General Description: 
+> General Description: 
 Maze type game where the player has to solve a puzzle by moving boxes into a specific place, there will be two difficulties, there will also be five levels with increasing difficulty. and by completing the last level the player will win the game. 
   
 - Easy which will just be the player working out how to get all box into their spots.
@@ -28,7 +28,7 @@ if the player realizes they've messed up they will be able to restart the level 
 # Functions:
 -main loop
 
- - window.onload = function () {
+ ` window.onload = function () {
     canvas = document.getElementById('gameCanvas');
     canvasContext = canvas.getContext('2d');
 
@@ -43,6 +43,6 @@ if the player realizes they've messed up they will be able to restart the level 
  - function colorRect(x, y, w, h, c) {
     canvasContext.fillStyle = c;
     canvasContext.fillRect(x, y, w, h);
-  }// draw canvasa func 
+  }// draw canvasa func `
 
 
