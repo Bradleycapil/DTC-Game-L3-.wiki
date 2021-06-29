@@ -6,8 +6,8 @@ Maze type game where the player has to solve a puzzle by moving boxes into a spe
 
 if the player realizes they've messed up they will be able to restart the level by pressing a reset button. 
 
-### Vars
-## player
+### ### ### ### ###  Vars
+# ## player
 *   var pXpos = 0;
 *   var pYpos = 0;
 *   var pXspeed = 2;
