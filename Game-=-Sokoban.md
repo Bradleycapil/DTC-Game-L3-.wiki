@@ -28,21 +28,19 @@ if the player realizes they've messed up they will be able to restart the level 
 # Functions:
 -main loop
 
-- ` window.onload = function () { ` 
-   > canvas = document.getElementById('gameCanvas');` 
-    >canvasContext = canvas.getContext('2d');` 
+  window.onload = function () {
+    canvas = document.getElementById('gameCanvas');
+    canvasContext = canvas.getContext('2d');
 
-   > setInterval(mainloop, 1000 / 50);` 
- > } // load canvas func` 
+  function mainloop() {
+    colorRect(0, 0, canvas.width, canvas.height, 'black'); // bg
+    player.drawRect(); // player
+  } // end mainloop func
 
--` > function mainloop() {`
- `>    colorRect(0, 0, canvas.width, canvas.height, 'black'); // bg`
- ` >  player.drawRect(); // player` 
-  `>} // end mainloop func`
+  function colorRect(x, y, w, h, c) {
+    canvasContext.fillStyle = c;
+    canvasContext.fillRect(x, y, w, h);
+  }// draw canvasa func 
 
--> ` function colorRect(x, y, w, h, c) {`
- >  ` canvasContext.fillStyle = c;`
- > `  canvasContext.fillRect(x, y, w, h);` 
-> ` }// draw canvasa func ` 
 
 
